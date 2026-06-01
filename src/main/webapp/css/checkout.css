@@ -1,0 +1,209 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #c9d6df 0%, #f4f1e9 100%);
+}
+
+/* ================= CHECKOUT PAGE ================= */
+
+.checkout-wrapper {
+    max-width: 1220px;
+    margin: 28px auto 40px;
+    background: rgba(245, 248, 241, 0.88);
+    border: 1px solid rgba(255,255,255,0.6);
+    box-shadow: 0 20px 45px rgba(36, 42, 55, 0.12);
+    border-radius: 34px;
+    padding: 34px;
+    backdrop-filter: blur(14px);
+}
+
+.page-title {
+    font-size: 52px;
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    color: #0f172a;
+    margin-bottom: 28px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 28px;
+    align-items: start;
+}
+
+/* ================= FORM BOX ================= */
+
+.checkout-form-box {
+    background: rgba(255,255,255,0.78);
+    padding: 32px;
+    border-radius: 30px;
+    box-shadow: 0 16px 35px rgba(28, 40, 60, 0.08);
+}
+
+.checkout-form-box h3 {
+    color: #111827;
+    margin-bottom: 24px;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.checkout-form-box .form-group {
+    margin-bottom: 20px;
+}
+
+.checkout-form-box label {
+    display: block;
+    margin-bottom: 8px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.checkout-form-box textarea,
+.checkout-form-box select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 15px 16px;
+    font-size: 15px;
+    color: #111827;
+    font-weight: 600;
+    box-shadow: inset 0 0 0 1px #e4e8df;
+}
+
+.checkout-form-box textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.checkout-form-box textarea:focus,
+.checkout-form-box select:focus {
+    box-shadow: inset 0 0 0 2px #d9f25f;
+}
+
+.checkout-form-box .btn-primary {
+    background: #0f172a;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 15px 22px;
+    font-weight: 800;
+}
+
+.checkout-form-box .btn-outline {
+    border-radius: 999px;
+    padding: 14px 22px;
+    font-weight: 800;
+    border: 1px solid #0f172a;
+    color: #0f172a;
+    margin-left: 12px;
+}
+
+.checkout-form-box .btn-outline:hover {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+/* ================= SUMMARY ================= */
+
+.checkout-summary {
+    background: rgba(255,255,255,0.78);
+    padding: 26px;
+    border-radius: 30px;
+    box-shadow: 0 16px 35px rgba(28, 40, 60, 0.08);
+    position: sticky;
+    top: 110px;
+}
+
+.checkout-summary h3 {
+    color: #111827;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 22px;
+    letter-spacing: -0.5px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e8ded9;
+}
+
+.summary-item h4 {
+    color: #111827;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.summary-item p {
+    color: #667085;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.summary-item strong {
+    color: #0f172a;
+    white-space: nowrap;
+    font-weight: 800;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 2px solid #0f172a;
+}
+
+.summary-total span {
+    color: #374151;
+    font-weight: 800;
+}
+
+.summary-total strong {
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 950px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+}
+
+@media (max-width: 560px) {
+    .checkout-wrapper {
+        padding: 18px;
+        border-radius: 24px;
+    }
+
+    .page-title {
+        font-size: 38px;
+    }
+
+    .checkout-form-box {
+        padding: 22px;
+    }
+
+    .checkout-form-box .btn-outline {
+        display: inline-block;
+        margin-left: 0;
+        margin-top: 12px;
+    }
+}
